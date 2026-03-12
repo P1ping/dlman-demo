@@ -26,10 +26,10 @@ with doc.head:
     meta(name="viewport", content="width=device-width, initial-scale=1")
     title("Accent Normalization Demo")
     link(
-        href="/demo/statics/bootstrap-5.2.3-dist/css/bootstrap.min.css",
+        href="/dlman-demo/statics/bootstrap-5.2.3-dist/css/bootstrap.min.css",
         rel="stylesheet",
     )
-    link(href="/demo/statics/my.css", rel="stylesheet")
+    link(href="/dlman-demo/statics/my.css", rel="stylesheet")
 
 with doc:
     # Title and Metadata:
@@ -47,7 +47,7 @@ with doc:
                 "You can download all audio files on this page by cloning this",
                 a(
                     "github repository",
-                    href="https://github.com/dlm-an/demo",
+                    href="https://github.com/P1ping/dlman-demo",
                 ),
                 ".",
                 cls="lead",
@@ -165,8 +165,8 @@ with doc:
             scroll_hint()
 
 with doc.footer:
-    script(src="/demo/statics/jquery/jquery-3.7.1.slim.min.js")
-    script(src="/demo/statics/bootstrap-5.2.3-dist/js/bootstrap.min.js")
+    script(src="/dlman-demo/statics/jquery/jquery-3.7.1.slim.min.js")
+    script(src="/dlman-demo/statics/bootstrap-5.2.3-dist/js/bootstrap.min.js")
 
 # Script for accent-group filtering and single-audio playback:
 doc.children.append(
